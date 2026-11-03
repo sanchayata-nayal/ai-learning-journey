@@ -1,0 +1,26 @@
+# Private does not mean all local material belongs in Git.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+secrets*
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+data/raw/
+checkpoints/
+outputs/large/
+sources/raw/
+course-materials/
+personal-profiles/
+*.pdf
+*.ppt
+*.pptx
+*.docx
+*.pt
+*.pth
+*.safetensors
